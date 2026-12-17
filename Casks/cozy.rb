@@ -1,9 +1,9 @@
 cask "cozy" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.15.1"
-  sha256 arm:   "7ffe9ca43127ccceeb637c18c6a729a0656569da19d81523d62b87e79dff3d9b",
-         intel: "82ba08c8f1b5711e88d70d6f3e867e290fddeb83b71d0b5cadbea8645ae38dd4"
+  version "1.16.0"
+  sha256 arm:   "4b4aace289843dc953c26f90de3eafaa151020f917e54f218ab705d659800bc4",
+         intel: "a21080df06110aaedc05db1e4f2055ea995bc9ac6169fa13dd5761c762ec3f2c"
 
   url "https://cozyjournal.app/downloads/cozy-#{version}-#{arch}.dmg"
   name "Cozy"
